@@ -92,3 +92,7 @@ Scripts/compare_si4ti.py
 Scripts/debug_lines.py
 .github/copilot-instructions.md
 Scripts/compare_maps.ipynb
+tests/data/sim2seis/model/config_observed_seismic_maps_new.yml
+tests/data/sim2seis/model/config_observed_seismic_maps.yml
+tests/data/sim2seis/model/config_synthetic_seismic_maps_new.yml
+tests/data/sim2seis/model/config_synthetic_seismic_maps.yml

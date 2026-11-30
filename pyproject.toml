@@ -48,10 +48,10 @@ dependencies = [
     "fmu-tools >= 1.32.0",
     "fmu-config",
     "fmu-dataio",
-    "fmu-pem >= 1.0.0",
+    "fmu-pem >= 2.0.1",
     "pydantic",
     "ert",
-    "seismic-forward >= 4.5.1",
+    "seismic-forward >= 5.0.0",
     "si4ti",
 ]
 

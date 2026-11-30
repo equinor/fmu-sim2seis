@@ -111,7 +111,7 @@ def run_test_sim2seis_seismic_forward(monkeypatch, data_dir):
     expected_values = [
         2507.2085,
         171.42592,
-        383.3775,
+        384.28033,
     ]
     for test_file, truth_value in zip(test_files, expected_values):
         value = get_sum_value(test_file)
@@ -145,7 +145,7 @@ def run_test_sim2seis_seismic_inversion(monkeypatch, data_dir):
     expected_values = [
         324.42212,
         1591.2764,
-        39.87298,
+        39.813515,
     ]
     for test_file, truth_value in zip(test_files, expected_values):
         value = get_sum_value(test_file)
@@ -191,11 +191,11 @@ def run_test_sim2seis_map(monkeypatch, data_dir):
     ]
     expected_values = [
         1673.4673521434306,
-        -1022.0935972341945,
-        21288142264.44741,
-        21288142266.474922,
-        -5039.580232266145,
-        3966.320646810609,
+        -1023.6590104910739,
+        21288020457.803093,
+        21288020459.807285,
+        -5041.757590910571,
+        3962.349642036591,
     ]
     for test_file, truth_value in zip(test_files, expected_values):
         value = get_sum_value(test_file)
